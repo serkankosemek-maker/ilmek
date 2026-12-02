@@ -1,0 +1,7 @@
+sources:
+  - ufo/IlmekKanavice-Bold.ufo
+  - ufo/IlmekKanavice-Regular.ufo
+  - ufo/IlmekOrgu-Bold.ufo
+  - ufo/IlmekOrgu-Regular.ufo
+buildVariable: false
+buildOTF: false
